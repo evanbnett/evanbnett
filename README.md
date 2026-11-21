@@ -35,9 +35,9 @@ I care about readable architecture, predictable performance and codebases that a
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,astro,nextjs,git,go,rust,linux&theme=dark&perline=9">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,astro,nextjs,git,go,rust,linux&theme=light&perline=9">
-  <img alt="Java, Kotlin, TypeScript, Astro, Next.js, Git, Go, Rust, Linux" src="https://skillicons.dev/icons?i=java,kotlin,ts,astro,nextjs,git,go,rust,linux&perline=9">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Castro%2Cnextjs%2Cgit%2Cgo%2Crust%2Clinux&theme=dark&perline=9">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Castro%2Cnextjs%2Cgit%2Cgo%2Crust%2Clinux&theme=light&perline=9">
+  <img alt="Java, Kotlin, TypeScript, Astro, Next.js, Git, Go, Rust, Linux" src="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Castro%2Cnextjs%2Cgit%2Cgo%2Crust%2Clinux&perline=9">
 </picture>
 
 </div>
@@ -86,8 +86,8 @@ Configurable, well-structured and production-ready codebases
 
 ### Featured
 
-<a href="https://github.com/Sapphire-Development/REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sapphire-Development&repo=REPO_NAME&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8&icon_color=60A5FA" alt="Featured repository">
+<a href="https://github.com/Sapphire-Development/SDLore">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sapphire-Development&repo=SDLore&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8&icon_color=60A5FA" alt="Featured repository">
 </a>
 
 <br><br>
