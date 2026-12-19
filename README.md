@@ -46,19 +46,6 @@ I care about readable architecture, predictable performance and codebases that a
 
 <div align="center">
 
-### Focus
-
-Paper plugin development in Java and Kotlin<br>
-Packet-based rendering with PacketEvents and Display Entities<br>
-Gameplay systems: minigames, crates, lootboxes and per-viewer holograms<br>
-Configurable, well-structured and production-ready codebases
-
-</div>
-
----
-
-<div align="center">
-
 ### Activity
 
 <picture>
